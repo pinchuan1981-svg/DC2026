@@ -1,0 +1,26 @@
+# CMake 與 Visual Studio 建置產物
+build/
+out/
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+
+# IDE 個人環境快取
+.vscode/
+
+# 執行期本機設定與個人死線資料（程式啟動時會自動重建）
+config.json
+data/*.json
+data/*.tmp
+
+# 同步日誌與 Google 機密憑證
+logs/
+secrets/
+
+# 編譯輸出執行檔
+*.exe
+*.dll
+*.lib
+*.pdb
